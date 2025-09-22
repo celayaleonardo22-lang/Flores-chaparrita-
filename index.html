@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flores YouLove</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      text-align: center;
+      background-color: #ffebf0;
+      color: #d6336c;
+      overflow: hidden;
+    }
+    h1 {
+      margin-top: 50px;
+      font-size: 3em;
+      animation: fadeIn 3s ease-in-out forwards;
+    }
+    p {
+      margin-top: 20px;
+      font-size: 1.8em;
+      animation: fadeIn 5s ease-in-out forwards;
+    }
+    .flowers {
+      margin-top: 40px;
+    }
+    .flowers img {
+      width: 200px;
+      margin: 10px;
+      opacity: 0;
+      transform: scale(0.5);
+      animation: bloom 3s ease-in-out forwards;
+    }
+    .flowers img:nth-child(1) {
+      animation-delay: 2s;
+    }
+    .flowers img:nth-child(2) {
+      animation-delay: 4s;
+    }
+    .flowers img:nth-child(3) {
+      animation-delay: 6s;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes bloom {
+      0% { opacity: 0; transform: scale(0.5); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    iframe {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Flores YouLove</h1>
+  <p>Te amo mucho chaparrita hermosa</p>
+  <div class="flowers">
+    <img src="https://i.ibb.co/4YJv8m0/flower1.png" alt="Flor 1">
+    <img src="https://i.ibb.co/dBLXh9p/flower2.png" alt="Flor 2">
+    <img src="https://i.ibb.co/7YjrbJ2/flower3.png" alt="Flor 3">
+  </div>
+  
+  <!-- Reproducción automática de música desde YouTube -->
+  <iframe width="0" height="0" src="https://www.youtube.com/embed/YNqug5jirKc?autoplay=1&loop=1&playlist=YNqug5jirKc" frameborder="0" allow="autoplay"></iframe>
+</body>
+</html>
